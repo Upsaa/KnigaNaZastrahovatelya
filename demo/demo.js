@@ -1,6 +1,8 @@
 // The shareable demo. Each visitor gets a private copy of the invented clients, kept only in this open page.
 // Dates move with the calendar, so there is always somebody to call today.
 (() => {
+  // the phone section: on the public page the code leads to this demo, inside a preview there is no address to give
+  window.phoneInfo = async () => (/(\.github\.io|^localhost|^127\.0\.0\.1)$/.test(location.hostname) ? { demo: true, urls: [location.href.split(/[?#]/)[0]] } : null);
   const MADE = '2026-12-26', META = { fromCache: false, hasPendingWrites: false }, colls = new Map(), subs = new Map();
   const copy = x => JSON.parse(JSON.stringify(x)), map = c => colls.get(c) || colls.set(c, new Map()).get(c), hear = p => subs.get(p) || subs.set(p, new Set()).get(p);
   const n = new Date(), days = Math.round((Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) - Date.parse(MADE)) / 864e5);
