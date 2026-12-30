@@ -29,7 +29,9 @@
   // the phone numbers and addresses are invented, so nothing is called or sent from here
   const NAME = { viber: 'Viber', whatsapp: 'WhatsApp', sms: 'SMS', email: 'имейлът' };
   document.addEventListener('click', e => {
-    const a = e.target.closest?.('a[href]'); if (!a || !(a.dataset.go || /^(tel|sms|viber|mailto|whatsapp):|wa\.me\//.test(a.getAttribute('href')))) return;
+    const a = e.target.closest?.('a[href]'); if (a?.dataset.pick) { e.preventDefault(); say('В програмата сега писмото се отваря там, където избрахте. В демото не се праща нищо.'); return; }
+    if (a?.dataset.to !== undefined && !document.documentElement.dataset.mail) return; // the page asks which mail first
+    if (!a || !(a.dataset.go || a.dataset.to || /^(tel|sms|viber|mailto|whatsapp):|wa\.me\//.test(a.getAttribute('href')))) return;
     e.preventDefault(); e.stopPropagation(); const k = a.dataset.go;
     if (!k) return say('В демото не се звъни и не се праща нищо. В програмата тук се отваря разговорът с клиента.');
     const rest = `В програмата сега се отваря ${NAME[k]} с този клиент. В демото не се праща нищо.`; navigator.clipboard.writeText(a.dataset.msg).then(() => say('Текстът е копиран. ' + rest), () => say(rest));

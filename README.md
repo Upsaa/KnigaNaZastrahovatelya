@@ -31,10 +31,10 @@
 
 | Система | Файл | Изисква |
 | --- | --- | --- |
-| Windows | [Kniga-Windows_v0.8.1.exe](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.1/Kniga-Windows_v0.8.1.exe) | Windows 10 или 11, 64-битов |
-| Mac | [Kniga-Mac_v0.8.1.pkg](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.1/Kniga-Mac_v0.8.1.pkg) | macOS 13.5 или по-нов |
-| Linux | [Kniga-Linux_v0.8.1.deb](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.1/Kniga-Linux_v0.8.1.deb) | Ubuntu 20.04, Debian 10 или по-нови |
-| Други Linux | [Kniga-Linux_v0.8.1.tar.gz](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.1/Kniga-Linux_v0.8.1.tar.gz) | 64-битов със systemd |
+| Windows | [Kniga-Windows_v0.8.2.exe](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.2/Kniga-Windows_v0.8.2.exe) | Windows 10 или 11, 64-битов |
+| Mac | [Kniga-Mac_v0.8.2.pkg](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.2/Kniga-Mac_v0.8.2.pkg) | macOS 13.5 или по-нов |
+| Linux | [Kniga-Linux_v0.8.2.deb](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.2/Kniga-Linux_v0.8.2.deb) | Ubuntu 20.04, Debian 10 или по-нови |
+| Други Linux | [Kniga-Linux_v0.8.2.tar.gz](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.2/Kniga-Linux_v0.8.2.tar.gz) | 64-битов със systemd |
 
 Версията е част от името на файла. По-нови издания: [всички файлове](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/latest).
 
