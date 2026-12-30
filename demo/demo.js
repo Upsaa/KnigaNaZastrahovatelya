@@ -36,8 +36,14 @@
     if (!k) return say('В демото не се звъни и не се праща нищо. В програмата тук се отваря разговорът с клиента.');
     const rest = `В програмата сега се отваря ${NAME[k]} с този клиент. В демото не се праща нищо.`; navigator.clipboard.writeText(a.dataset.msg).then(() => say('Текстът е копиран. ' + rest), () => say(rest));
   }, true);
-  // whose profile it is; the rows of the office version are only named here
-  const who = () => { window.profile('Демо', 'Пробвате като управител'); const p = document.createElement('p'); p.textContent = 'В програмата тук са и „Управление“, „Смяна на парола“ и „Изход“.'; document.getElementById('pf-x').append(p); };
+  // whose profile it is; the rows of the office version are shown and say what they open
+  const who = () => {
+    window.profile('Демо', 'Пробвате като управител');
+    const row = (group, icon, text, hint, what) => { const r = document.createElement('button'); r.type = 'button'; r.innerHTML = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${icon}"/></svg><span>${text}${hint ? `<small>${hint}</small>` : ''}</span>`; r.onclick = () => say(what); document.getElementById(group).append(r); return r; };
+    row('pf-a', 'M4 20V6l8-3 8 3v14M4 20h16M9 20v-4h6v4M8.5 9h.01M12 9h.01M15.5 9h.01M8.5 12.5h.01M12 12.5h.01M15.5 12.5h.01', 'Управление', 'Хора, лиценз, копия и нова версия', 'В програмата тук управителят добавя хора, зарежда лиценза и прави резервно копие. В демото го няма.');
+    row('pf-x', 'M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3M12 14.5v2', 'Смяна на парола', '', 'В програмата всеки влиза със своя парола и я сменя оттук. В демото няма вход.');
+    row('pf-x', 'M10 4H5v16h5M15 8l4 4-4 4M19 12H9', 'Изход', '', 'В програмата оттук се излиза. В демото няма вход.').className = 'out';
+  };
   document.addEventListener('DOMContentLoaded', who);
   let t; function say(x) { const b = document.getElementById('demo-say'); b.textContent = x; b.hidden = false; clearTimeout(t); t = setTimeout(() => b.hidden = true, 5000); }
 })();

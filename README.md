@@ -14,7 +14,7 @@ Lite е версията за един офис до десет души.
 
 | | |
 | --- | --- |
-| **Кого да потърсите** | Клиентите за обаждане днес, тази седмица и този месец |
+| **Кого да потърсите** | Клиентите за обаждане днес, тази седмица и този месец, и просрочените |
 | **Всички полици на клиента** | Гражданска, каско, живот, дом, здравна, пътуване и други |
 | **Вноски** | Платени, наближаващи и просрочени |
 | **Напомняне с готов текст** | Viber, WhatsApp, SMS или имейл |
@@ -33,10 +33,10 @@ Lite е версията за един офис до десет души.
 
 | Система | Файл | Изисква |
 | --- | --- | --- |
-| Windows | [Kniga-Lite-Windows_v0.8.3.exe](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.3/Kniga-Lite-Windows_v0.8.3.exe) | Windows 10 или 11, 64-битов |
-| Mac | [Kniga-Lite-Mac_v0.8.3.pkg](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.3/Kniga-Lite-Mac_v0.8.3.pkg) | macOS 13.5 или по-нов |
-| Linux | [Kniga-Lite-Linux_v0.8.3.deb](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.3/Kniga-Lite-Linux_v0.8.3.deb) | Ubuntu 20.04, Debian 10 или по-нови |
-| Други Linux | [Kniga-Lite-Linux_v0.8.3.tar.gz](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.3/Kniga-Lite-Linux_v0.8.3.tar.gz) | 64-битов със systemd |
+| Windows | [Kniga-Lite-Windows_v0.8.4.exe](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.4/Kniga-Lite-Windows_v0.8.4.exe) | Windows 10 или 11, 64-битов |
+| Mac | [Kniga-Lite-Mac_v0.8.4.pkg](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.4/Kniga-Lite-Mac_v0.8.4.pkg) | macOS 13.5 или по-нов |
+| Linux | [Kniga-Lite-Linux_v0.8.4.deb](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.4/Kniga-Lite-Linux_v0.8.4.deb) | Ubuntu 20.04, Debian 10 или по-нови |
+| Други Linux | [Kniga-Lite-Linux_v0.8.4.tar.gz](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.4/Kniga-Lite-Linux_v0.8.4.tar.gz) | 64-битов със systemd |
 
 Версията е част от името на файла. Файловете без „Lite“ в името са същите, само за обновяване от 0.8.2 и по-стари. Всички издания: [файлове](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases).
 
