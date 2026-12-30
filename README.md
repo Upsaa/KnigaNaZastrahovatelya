@@ -20,16 +20,23 @@
 
 ![Списък с клиенти и полици, измислени данни](img/politsi.webp)
 
+## Защо да изберете Книгата
+
+- **Удобна:** отваряте я и виждате кого да потърсите, с готов текст за всеки.
+- **Надеждна:** данните са на компютъра в офиса, с копие всеки ден.
+- **Функционална:** полици, вноски, календар, търсене, роли и история.
+- **Нагласява се:** полета, справки, екрани и връзки с други програми според нуждите на брокера.
+
 ## Изтегляне
 
 | Система | Файл | Изисква |
 | --- | --- | --- |
-| Windows | [Kniga-Windows.exe](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.0/Kniga-Windows.exe) | Windows 10 или 11, 64-битов |
-| Mac | [Kniga-Mac.pkg](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.0/Kniga-Mac.pkg) | macOS 13.5 или по-нов |
-| Linux | [Kniga-Linux.deb](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.0/Kniga-Linux.deb) | Ubuntu 20.04, Debian 10 или по-нови |
-| Други Linux | [Kniga-Linux.tar.gz](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.0/Kniga-Linux.tar.gz) | 64-битов със systemd |
+| Windows | [Kniga-Windows_v0.8.1.exe](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.1/Kniga-Windows_v0.8.1.exe) | Windows 10 или 11, 64-битов |
+| Mac | [Kniga-Mac_v0.8.1.pkg](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.1/Kniga-Mac_v0.8.1.pkg) | macOS 13.5 или по-нов |
+| Linux | [Kniga-Linux_v0.8.1.deb](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.1/Kniga-Linux_v0.8.1.deb) | Ubuntu 20.04, Debian 10 или по-нови |
+| Други Linux | [Kniga-Linux_v0.8.1.tar.gz](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.1/Kniga-Linux_v0.8.1.tar.gz) | 64-битов със systemd |
 
-По-нови издания: [всички файлове](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/latest).
+Версията е част от името на файла. По-нови издания: [всички файлове](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/latest).
 
 Програмата се инсталира на един компютър в офиса. Колегите я отварят през браузъра, също от телефон и таблет в офисната мрежа. [Стъпките за инсталиране](https://upsaa.github.io/KnigaNaZastrahovatelya/svalyane.html).
 
