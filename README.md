@@ -1,4 +1,4 @@
-<p align="center"><img src="img/banner.webp" alt="Книга на застрахователя: клиенти, полици, вноски и напомняния за застрахователния офис" width="100%"></p>
+<p align="center"><img src="img/banner.webp" alt="Книга на застрахователя Lite: клиенти, полици, вноски и напомняния за застрахователния офис" width="100%"></p>
 
 <p align="center"><a href="https://upsaa.github.io/KnigaNaZastrahovatelya/"><b>Сайт</b></a> &nbsp;·&nbsp; <a href="https://upsaa.github.io/KnigaNaZastrahovatelya/demo/"><b>Демо</b></a> &nbsp;·&nbsp; <a href="https://upsaa.github.io/KnigaNaZastrahovatelya/svalyane.html"><b>Изтегляне</b></a> &nbsp;·&nbsp; <a href="https://upsaa.github.io/KnigaNaZastrahovatelya/abonament.html"><b>Поддръжка</b></a></p>
 
@@ -8,7 +8,9 @@
 <img alt="30 дни проба" src="https://img.shields.io/badge/%D0%BF%D1%80%D0%BE%D0%B1%D0%B0-30%20%D0%B4%D0%BD%D0%B8-ffc93c">
 </p>
 
-## Какво прави
+## Какво прави Lite
+
+Lite е версията за един офис до десет души.
 
 | | |
 | --- | --- |
@@ -25,18 +27,18 @@
 - **Удобна:** отваряте я и виждате кого да потърсите, с готов текст за всеки.
 - **Надеждна:** данните са на компютъра в офиса, с копие всеки ден.
 - **Функционална:** полици, вноски, календар, търсене, роли и история.
-- **Нагласява се:** полета, справки, екрани и връзки с други програми според нуждите на брокера.
+- **Нагласява се:** полета, справки, екрани и връзки с други програми според нуждите на офиса.
 
 ## Изтегляне
 
 | Система | Файл | Изисква |
 | --- | --- | --- |
-| Windows | [Kniga-Windows_v0.8.2.exe](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.2/Kniga-Windows_v0.8.2.exe) | Windows 10 или 11, 64-битов |
-| Mac | [Kniga-Mac_v0.8.2.pkg](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.2/Kniga-Mac_v0.8.2.pkg) | macOS 13.5 или по-нов |
-| Linux | [Kniga-Linux_v0.8.2.deb](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.2/Kniga-Linux_v0.8.2.deb) | Ubuntu 20.04, Debian 10 или по-нови |
-| Други Linux | [Kniga-Linux_v0.8.2.tar.gz](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.2/Kniga-Linux_v0.8.2.tar.gz) | 64-битов със systemd |
+| Windows | [Kniga-Lite-Windows_v0.8.3.exe](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.3/Kniga-Lite-Windows_v0.8.3.exe) | Windows 10 или 11, 64-битов |
+| Mac | [Kniga-Lite-Mac_v0.8.3.pkg](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.3/Kniga-Lite-Mac_v0.8.3.pkg) | macOS 13.5 или по-нов |
+| Linux | [Kniga-Lite-Linux_v0.8.3.deb](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.3/Kniga-Lite-Linux_v0.8.3.deb) | Ubuntu 20.04, Debian 10 или по-нови |
+| Други Linux | [Kniga-Lite-Linux_v0.8.3.tar.gz](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/download/v0.8.3/Kniga-Lite-Linux_v0.8.3.tar.gz) | 64-битов със systemd |
 
-Версията е част от името на файла. По-нови издания: [всички файлове](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases/latest).
+Версията е част от името на файла. Файловете без „Lite“ в името са същите, само за обновяване от 0.8.2 и по-стари. Всички издания: [файлове](https://github.com/Upsaa/KnigaNaZastrahovatelya/releases).
 
 Програмата се инсталира на един компютър в офиса. Колегите я отварят през браузъра, също от телефон и таблет в офисната мрежа. [Стъпките за инсталиране](https://upsaa.github.io/KnigaNaZastrahovatelya/svalyane.html).
 

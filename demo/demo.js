@@ -36,5 +36,8 @@
     if (!k) return say('В демото не се звъни и не се праща нищо. В програмата тук се отваря разговорът с клиента.');
     const rest = `В програмата сега се отваря ${NAME[k]} с този клиент. В демото не се праща нищо.`; navigator.clipboard.writeText(a.dataset.msg).then(() => say('Текстът е копиран. ' + rest), () => say(rest));
   }, true);
+  // whose profile it is; the rows of the office version are only named here
+  const who = () => { window.profile('Демо', 'Пробвате като управител'); const p = document.createElement('p'); p.textContent = 'В програмата тук са и „Управление“, „Смяна на парола“ и „Изход“.'; document.getElementById('pf-x').append(p); };
+  document.addEventListener('DOMContentLoaded', who);
   let t; function say(x) { const b = document.getElementById('demo-say'); b.textContent = x; b.hidden = false; clearTimeout(t); t = setTimeout(() => b.hidden = true, 5000); }
 })();
